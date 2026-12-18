@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: jdbc:mariadb://localhost:3306/MovieBookingApp
+    driver-clas: jdbc:mariadb://localhost:3306
+    username: coder
+    password: 123
+  jpa:
+      hibernate:
+        ddl-auto: update
+      show-sql: true
+
+
+jwt:
+  secret: uuSwbARcnbMH3cpFdTZ5ZSTNg80n2yRa+Y5VpJSIhPo=
+  expiration: 3600000
